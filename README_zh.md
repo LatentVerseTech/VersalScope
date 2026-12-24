@@ -1,8 +1,16 @@
 # VersalScope
 
+[![Blog](https://img.shields.io/badge/Blog-Versal_Release-0e5c47.svg)](https://latentversetech.com/blog/versal.html)
+[![Versal API](https://img.shields.io/badge/API-Versal-1f6feb.svg)](https://versal.latentversetech.com)
+[![Versal GitHub](https://img.shields.io/badge/Code-LatentVerseTech%2FVersal-black.svg)](https://github.com/LatentVerseTech/Versal)
+
 **面向原子指令遵循与零样本跨本体迁移的诊断仿真基准**
 
 [English](README.md) | [中文](README_zh.md)
+
+<p align="center">
+  <img src="docs/assets/versal_overview.png" alt="Versal Overview" width="100%" />
+</p>
 
 现有仿真基准往往把长程序列记忆、固定单指令布局与单一本体评测绑在一起，使得针对固定任务微调过的策略可以靠死记流程或视觉走捷径拿高分，却难以检验真正的语言可控性与跨本体泛化能力。
 
@@ -29,7 +37,7 @@
 | VPP2 | EEF（RoboDojo 微调） | 32.2 | 9.0 | 20.6 | 12.8 | 6.9 | 9.9 | 9.7 | 5.3 | 7.5 |
 | WALL-OSS-1.0-lite | EEF（RoboDojo 微调） | 30.5 | 11.4 | 20.9 | 12.2 | 7.8 | 10.0 | 12.8 | 11.4 | 12.1 |
 | Era0 | EEF（RoboDojo 微调） | 19.2 | 6.4 | 12.8 | 6.4 | 6.4 | 6.4 | 7.2 | 2.8 | 5.0 |
-| Dream-1-Beta | EEF（API） | 5.0 | 3.2 | 4.1 | 3.7 | 2.8 | 3.3 | 4.6 | 5.1 | 4.8 |
+| Dream-1-Beta | EEF（API） | 5.0 | 3.1 | 4.1 | 3.6 | 2.8 | 3.2 | 4.4 | 5.0 | 4.7 |
 | **Versal (Ours)** | EEF（预训练权重） | 31.7 | **14.4** | **23.0** | **22.8** | **10.9** | **16.9** | **21.1** | **13.1** | **17.1** |
 
 ### 任务成功率（SR，%）
@@ -41,7 +49,7 @@
 | VPP2 | EEF（RoboDojo 微调） | 24.1 | 5.9 | 15.0 | 4.4 | 0.6 | 2.5 | 4.4 | 1.7 | 3.1 |
 | WALL-OSS-1.0-lite | EEF（RoboDojo 微调） | 20.6 | 6.3 | 13.4 | 5.6 | 2.8 | 4.2 | 6.7 | 3.9 | 5.3 |
 | Era0 | EEF（RoboDojo 微调） | 13.7 | 2.2 | 8.0 | 2.8 | 1.7 | 2.2 | 3.9 | 2.8 | 3.3 |
-| Dream-1-Beta | EEF（API） | 4.1 | 1.9 | 3.0 | 1.1 | 0.6 | 0.8 | 2.3 | 1.7 | 2.0 |
+| Dream-1-Beta | EEF（API） | 4.1 | 1.9 | 3.0 | 1.1 | 0.6 | 0.8 | 2.2 | 1.7 | 1.9 |
 | **Versal (Ours)** | EEF（预训练权重） | 23.0 | **9.3** | **16.1** | **14.4** | **3.3** | **8.9** | **9.4** | **5.6** | **7.5** |
 
 ---
