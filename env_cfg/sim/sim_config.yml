@@ -1,0 +1,9 @@
+decimation: 1
+dt: 0.004
+render_interval: 10
+physx:
+  # Observed native task required at least 214113760 bytes; do not drop contacts.
+  gpu_collision_stack_size: 268435456
+scene:
+  num_envs: 10
+  env_spacing: 7

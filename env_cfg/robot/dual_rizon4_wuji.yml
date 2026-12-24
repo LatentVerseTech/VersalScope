@@ -1,0 +1,15 @@
+robots:
+  - robot_type: arm
+    robot_name: rizon4_wuji_left
+    side: left
+    coupled: false
+    default_root_pos: [-0.16, -0.76, 1.20]
+    default_root_rot: [0.707106781187, 0.0, -0.707106781187, 0.0]
+    grasp_perfect_direction: top_down_little_right
+  - robot_type: arm
+    robot_name: rizon4_wuji_right
+    side: right
+    coupled: false
+    default_root_pos: [0.16, -0.76, 1.20]
+    default_root_rot: [0.707106781187, 0.0, 0.707106781187, 0.0]
+    grasp_perfect_direction: top_down_little_left

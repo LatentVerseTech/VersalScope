@@ -1,0 +1,1021 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @${ASSETS_DIR}/Object/RoboDojo/Clutter/office_mail/00000/object.usdz@
+    ]
+)
+
+over "World"
+{
+    over "collision" (
+        delete apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+    )
+    {
+        def Mesh "gpu_hull_000_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 3, 0, 5, 1, 0, 2, 1, 3, 4, 3, 0, 4, 5, 0, 4, 2, 3, 4, 5, 1, 4, 2, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.0013456759, 0.051518656, 0.00044300675), (0.0013808722, 0.042602226, 0.0012040011), (0.0193457, 0.04262368, 0.0014606712), (0.019355295, 0.051495727, 0.00078638643), (0.019328168, 0.042757824, -0.00033182063), (0.0013638468, 0.04280533, -0.0005869467)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_001_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 4, 5, 2, 7, 3, 2, 4, 3, 2, 7, 1, 0, 4, 1, 5, 7, 1, 0, 2, 1, 5, 2, 6, 3, 7, 6, 1, 7, 6, 3, 4, 6, 1, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.05226296, 0.041237254, 0.00013835049), (0.06723328, 0.041237254, 0.00035477369), (0.052299958, 0.041051026, 0.0020711278), (0.05226773, 0.048726458, 0.0013056753), (0.052255314, 0.045566496, 0.00066718657), (0.06720901, 0.04117103, 0.00221673), (0.06724042, 0.048715845, 0.001359985), (0.0672664, 0.045526575, 0.0018754378)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_002_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [5, 1, 2, 5, 6, 1, 3, 1, 2, 3, 0, 1, 3, 5, 2, 3, 5, 0, 4, 5, 6, 4, 5, 0, 4, 6, 1, 4, 0, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.06602422, -0.03812203, -0.0015717044), (-0.06597263, -0.038122516, 0.00045173455), (-0.0837919, -0.038121276, -0.0007047927), (-0.07937055, -0.03812382, -0.0009578405), (-0.066027515, 0.044155024, -0.001291318), (-0.08305958, 0.049738143, -0.0006942059), (-0.06751585, 0.050221324, -0.00046949316)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_003_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 3, 0, 5, 1, 0, 2, 1, 3, 4, 3, 0, 4, 5, 0, 4, 2, 3, 4, 5, 1, 4, 2, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.029793095, 0.048605487, 0.00080862315), (0.029823095, 0.0411494, 0.0017365927), (0.044793297, 0.041167032, 0.001952847), (0.044803627, 0.048474725, 0.0012382661), (0.0447778, 0.041237254, 0.00003013896), (0.029807478, 0.041237254, -0.00018628407)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_004_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 5, 6, 4, 0, 6, 4, 0, 2, 8, 5, 6, 3, 4, 6, 3, 4, 2, 1, 0, 2, 1, 8, 2, 7, 8, 2, 7, 3, 2, 7, 8, 6, 7, 3, 6, 1, 8, 5, 1, 0, 5]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.05226296, -0.036624685, 0.0001383505), (0.052295435, -0.036624685, 0.002384045), (0.052299336, -0.03937073, 0.0021034542), (0.0522805, -0.04101732, 0.0019155069), (0.05225929, -0.041008342, 0.00037497553), (0.029807478, -0.036624685, -0.00018628401), (0.029803922, -0.04106849, 0.000051933333), (0.029824667, -0.04098256, 0.0015981578), (0.029818311, -0.036624685, 0.0020590976)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_005_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 4, 6, 7, 4, 6, 7, 5, 4, 2, 3, 6, 0, 5, 4, 0, 3, 4, 0, 7, 5, 0, 2, 3, 0, 2, 1, 8, 0, 1, 8, 0, 7, 8, 2, 1, 8, 7, 6, 8, 2, 6]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.06720901, 0.04117103, 0.00221673), (0.029842949, 0.039538175, 0.0018715647), (0.029839953, -0.036624685, 0.0020594103), (0.06718821, -0.03662487, 0.0022671274), (0.06723328, -0.036624685, 0.00035477357), (0.06723328, 0.041237254, 0.00035477369), (0.029807478, -0.036624685, -0.00018628401), (0.029807478, 0.041237254, -0.00018628407), (0.029823095, 0.0411494, 0.0017365927)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_006_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 7, 3, 1, 4, 5, 1, 0, 3, 6, 4, 5, 6, 7, 5, 6, 0, 7, 2, 1, 5, 2, 1, 3, 2, 7, 5, 2, 7, 3, 6, 1, 0, 6, 1, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.040542196, 0.035247874, 0.0010419093), (-0.040574674, 0.035247874, -0.0012037852), (-0.0405782, 0.044074375, -0.0008727884), (-0.04053142, 0.044033993, 0.0004380466), (-0.051053897, 0.035247874, -0.0013552813), (-0.0510619, 0.044103432, -0.0010290345), (-0.051021423, 0.035247874, 0.00089041295), (-0.05103651, 0.044146895, 0.00028072056)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_007_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 4, 6, 0, 4, 1, 0, 2, 5, 6, 4, 5, 1, 2, 5, 6, 0, 5, 1, 0, 3, 2, 4, 3, 5, 4, 3, 5, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.036037877, 0.044039935, 0.0005086059), (-0.021069543, 0.04406274, 0.00075203314), (-0.021064332, 0.04703414, 0.0005028812), (-0.021106657, 0.050221324, 0.00011841778), (-0.036076978, 0.050221324, -0.000098005396), (-0.021097837, 0.04430839, -0.00061767484), (-0.036069438, 0.044338353, -0.00076874136)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_008_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 6, 3, 1, 2, 3, 5, 1, 3, 5, 4, 1, 5, 6, 3, 5, 4, 6, 0, 4, 6, 0, 1, 2, 0, 4, 1, 7, 2, 6, 7, 0, 6, 7, 0, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.073217176, 0.044067536, 0.00069496967), (0.06723328, -0.036624685, 0.00035477357), (0.06724042, 0.048715845, 0.001359985), (0.06718821, -0.03662487, 0.0022671274), (0.07322141, -0.036624685, 0.00044134283), (0.07317343, -0.036624886, 0.0021093606), (0.07325514, 0.045531765, 0.0019371178), (0.07322862, 0.04870611, 0.0014434315)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_009_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 0, 1, 3, 2, 7, 3, 2, 0, 5, 0, 1, 6, 5, 1, 6, 2, 1, 6, 2, 7, 4, 3, 7, 4, 6, 7, 4, 6, 5, 4, 3, 0, 4, 5, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.040574674, -0.03812203, -0.0012037852), (-0.0405782, 0.044074375, -0.0008727884), (-0.021097837, 0.04430839, -0.00061767484), (-0.021091614, -0.03812203, -0.0009221224), (-0.021071361, -0.037941646, 0.0011907637), (-0.040536065, -0.037896387, 0.00082678284), (-0.04053142, 0.044033993, 0.0004380466), (-0.021069543, 0.04406274, 0.00075203314)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_010_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 7, 1, 3, 0, 7, 5, 2, 1, 5, 4, 2, 5, 7, 1, 6, 3, 7, 6, 5, 7, 6, 5, 4, 6, 3, 2, 6, 4, 2, 3, 0, 1, 3, 2, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.040574674, -0.03812203, -0.0012037852), (-0.06303015, -0.03812203, -0.0015284198), (-0.06303015, 0.035247874, -0.0015284198), (-0.040574674, 0.035247874, -0.0012037852), (-0.06289978, 0.035247184, 0.0006276103), (-0.062997036, -0.037877597, 0.00061721983), (-0.040542196, 0.035247874, 0.0010419093), (-0.040536065, -0.037896387, 0.00082678284)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_011_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 1, 0, 4, 6, 7, 2, 1, 7, 2, 3, 1, 2, 3, 6, 2, 6, 7, 5, 1, 7, 5, 4, 7, 4, 3, 6, 4, 3, 0, 5, 4, 0, 5, 1, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.0058549643, 0.029258493, -0.00053256087), (0.0058549643, -0.039619375, -0.0005325609), (0.0058698864, -0.03946595, 0.0014273254), (0.005865797, 0.029258493, 0.0017128207), (0.019328253, 0.029258493, -0.00033778013), (0.019328253, -0.039619375, -0.0003377802), (0.019339086, 0.029258493, 0.0019076015), (0.01934297, -0.03948745, 0.0016179777)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_012_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 1, 5, 0, 2, 3, 0, 1, 2, 8, 2, 3, 4, 0, 3, 4, 0, 5, 6, 1, 2, 6, 8, 2, 6, 1, 5, 6, 8, 5, 7, 8, 5, 7, 4, 5, 7, 8, 3, 7, 4, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.029807465, 0.042730562, -0.00018540013), (0.029807478, -0.039619375, -0.00018628406), (0.025316382, -0.039619375, -0.00025121096), (0.025316337, 0.042742245, -0.00024815177), (0.029824905, 0.042636357, 0.0016123242), (0.029839953, -0.036624685, 0.0020594103), (0.02982249, -0.039502826, 0.0017650366), (0.025333818, 0.042630922, 0.0015473301), (0.025331158, -0.03949692, 0.001701928)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_013_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 0, 6, 2, 0, 1, 3, 0, 6, 3, 0, 1, 7, 2, 6, 7, 3, 4, 7, 3, 6, 5, 2, 1, 5, 3, 4, 5, 3, 1, 5, 7, 2, 5, 7, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.062997036, -0.037877597, 0.00061721983), (-0.06597263, -0.038122516, 0.00045173455), (-0.06303015, -0.03812203, -0.0015284198), (-0.06600775, 0.04115837, 0.0003373775), (-0.06602422, 0.041237254, -0.0015717044), (-0.06602422, -0.03812203, -0.0015717044), (-0.06299105, 0.04103905, 0.0003933166), (-0.06303015, 0.041237254, -0.0015284198)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_014_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 0, 3, 1, 2, 3, 1, 5, 0, 1, 5, 2, 4, 0, 3, 4, 5, 0, 4, 2, 3, 4, 5, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.025342107, 0.048430603, 0.0009640128), (0.025316382, -0.039619375, -0.00025121096), (0.019328253, -0.039619375, -0.0003377802), (0.01931384, 0.04862292, 0.0006591607), (0.01934297, -0.03948745, 0.0016179777), (0.025331158, -0.03949692, 0.001701928)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_015_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 2, 4, 0, 3, 4, 5, 2, 4, 7, 0, 4, 7, 0, 8, 1, 0, 8, 1, 3, 2, 1, 0, 3, 9, 5, 2, 9, 1, 8, 9, 1, 2, 6, 7, 8, 6, 9, 8, 6, 9, 5, 6, 5, 4, 6, 7, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.07322141, 0.03375053, 0.00044134285), (0.07605116, 0.033751994, 0.0006593942), (0.076044075, -0.036625065, 0.0006946205), (0.07322141, -0.036624685, 0.00044134283), (0.07317343, -0.036624886, 0.0021093606), (0.07766235, -0.036624897, 0.0019910356), (0.07766769, 0.03372109, 0.0019940336), (0.073178254, 0.033722475, 0.0021020488), (0.07777977, 0.03375005, 0.0010071484), (0.077772684, -0.03662458, 0.0010423643)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_016_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 3, 0, 1, 4, 0, 2, 1, 3, 5, 3, 0, 5, 4, 0, 5, 2, 3, 5, 2, 1, 5, 1, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.021105342, 0.04868884, 0.000088947934), (-0.02108078, 0.029258493, 0.0013232594), (-0.00611046, 0.029258493, 0.0015396824), (-0.0060964907, 0.04836026, 0.000526737), (-0.021091614, 0.029258493, -0.0009221224), (-0.0061212927, 0.029258493, -0.0007056993)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_017_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [7, 3, 6, 4, 1, 2, 4, 6, 1, 4, 3, 2, 4, 3, 6, 0, 1, 2, 0, 3, 2, 0, 7, 1, 0, 7, 3, 5, 6, 1, 5, 7, 1, 5, 7, 6]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.076044075, -0.036625065, 0.0006946205), (0.080688275, -0.041117866, 0.0015129868), (0.05225929, -0.041008342, 0.00037497553), (0.05226296, -0.036624685, 0.0001383505), (0.0522805, -0.04101732, 0.0019155069), (0.07766235, -0.036624897, 0.0019910356), (0.052295435, -0.036624685, 0.002384045), (0.08068546, -0.03662475, 0.0015343381)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_018_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 3, 0, 4, 3, 0, 4, 1, 0, 2, 1, 3, 2, 4, 3, 2, 4, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.01933285, 0.048651792, 0.00084155414), (0.019333653, 0.051495727, 0.00078607356), (0.08252969, 0.05097397, 0.0016166684), (0.08371059, 0.04872843, 0.0016337403), (0.08251564, 0.050994292, 0.002741327)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_019_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 6, 5, 7, 3, 5, 7, 6, 5, 7, 0, 3, 7, 0, 6, 1, 4, 5, 1, 0, 3, 1, 4, 6, 1, 0, 6, 2, 3, 5, 2, 1, 5, 2, 1, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.055530414, 0.041168835, 0.00047474817), (-0.055544995, 0.041237254, -0.0014202083), (-0.055552416, 0.04411957, -0.0011130936), (-0.05552721, 0.044142596, 0.00022530124), (-0.06602422, 0.041237254, -0.0015717044), (-0.066027515, 0.044155024, -0.001291318), (-0.06600775, 0.04115837, 0.0003373775), (-0.06600399, 0.044132683, 0.0000912151)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_020_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 0, 2, 3, 4, 2, 1, 4, 2, 3, 4, 0, 1, 4, 0, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.03158045, -0.041207835, -0.0006880452), (-0.052549712, -0.041175775, 0.00030487106), (-0.03157027, -0.041041236, 0.00063428195), (-0.03156544, -0.047106102, 0.000050234816), (-0.05254553, -0.047106102, -0.00025307023)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_021_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 0, 3, 4, 2, 3, 1, 2, 0, 5, 0, 3, 5, 4, 3, 5, 1, 0, 5, 4, 2, 5, 1, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.013367165, -0.048596077, 0.000699817), (0.013355073, -0.039477978, 0.0015339731), (0.0013787135, -0.039458495, 0.001363439), (0.001348824, -0.048599027, 0.00044305227), (0.001363868, -0.039619375, -0.0005974878), (0.013340125, -0.039619375, -0.0004243494)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_022_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [5, 1, 2, 4, 5, 6, 4, 5, 1, 0, 1, 2, 0, 5, 2, 0, 4, 1, 3, 5, 6, 3, 0, 5, 3, 4, 6, 3, 0, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.053756315, -0.04100433, 0.0003965115), (0.058268655, -0.041027013, 0.0020005503), (0.058277875, -0.048493415, 0.0013490824), (0.03579202, -0.04105245, 0.00013807812), (0.035812855, -0.04099203, 0.0016821079), (0.03580087, -0.04854505, 0.0010241368), (0.03578801, -0.04249963, 0.00040748663)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_023_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 0, 2, 3, 0, 2, 3, 1, 2, 3, 1, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.021037402, 0.051428974, 0.00020243695), (-0.021089861, 0.05016063, -0.0005787437), (-0.040568072, 0.050221324, -0.00016293231), (-0.021087736, 0.050214086, 0.00030699032)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_024_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 0, 3, 1, 5, 4, 1, 5, 0, 7, 6, 3, 7, 0, 3, 7, 5, 0, 7, 5, 4, 7, 6, 4, 2, 6, 3, 2, 1, 3, 2, 6, 4, 2, 1, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.051021423, 0.035247874, 0.00089041295), (-0.051053897, 0.035247874, -0.0013552813), (-0.051053897, 0.041237254, -0.0013552814), (-0.051021405, 0.041048076, 0.00054195774), (-0.06303015, 0.035247874, -0.0015284198), (-0.06289978, 0.035247184, 0.0006276103), (-0.06303015, 0.041237254, -0.0015284198), (-0.06299105, 0.04103905, 0.0003933166)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_025_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 3, 1, 4, 0, 1, 4, 0, 3, 2, 3, 1, 2, 4, 1, 2, 4, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.07321308, -0.041117925, 0.0021158848), (0.058247395, -0.041195456, 0.0019810456), (0.05825708, -0.048493467, 0.0012902579), (0.073247984, -0.04844887, 0.0015655025), (0.0732381, -0.041228443, 0.00069023273)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_026_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [5, 2, 1, 5, 0, 1, 5, 0, 4, 3, 2, 1, 3, 0, 1, 3, 0, 4, 3, 5, 2, 3, 5, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.006115894, -0.04860086, 0.00041815414), (-0.012124464, -0.04860233, 0.0002482716), (-0.012109421, -0.033629995, -0.00079226855), (-0.0061212927, -0.033629995, -0.0007056993), (-0.00611046, -0.033629995, 0.0015396823), (-0.012098588, -0.033629995, 0.001453113)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_027_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 5, 6, 7, 1, 6, 7, 5, 6, 7, 0, 1, 7, 0, 5, 3, 4, 6, 3, 0, 1, 3, 4, 5, 3, 0, 5, 2, 1, 6, 2, 3, 6, 2, 3, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.02982249, -0.039502826, 0.0017650366), (0.029827034, -0.0424611, 0.001431425), (0.029799914, -0.042515673, 0.00032134235), (0.029807478, -0.039619375, -0.00018628406), (0.013340125, -0.039619375, -0.0004243494), (0.013355073, -0.039477978, 0.0015339731), (0.013332754, -0.04255976, 0.00008455395), (0.013359884, -0.042435054, 0.0012005097)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_028_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 3, 2, 0, 1, 2, 0, 1, 3, 4, 3, 2, 4, 1, 2, 4, 1, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.08068546, -0.03662475, 0.0015343381), (0.08071263, -0.048426356, 0.0015903995), (0.08052568, -0.03662183, 0.0024650844), (0.08366041, -0.036628157, 0.0016330149), (0.08355707, -0.04680287, 0.0017145389)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_029_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 1, 2, 0, 3, 2, 4, 3, 5, 4, 0, 1, 4, 1, 2, 4, 3, 2, 6, 3, 5, 6, 0, 3, 6, 4, 5, 6, 4, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.029799914, -0.042515673, 0.00032134235), (0.029827034, -0.0424611, 0.001431425), (0.029834418, -0.04855876, 0.0009378809), (0.019333605, -0.048582885, 0.00078607275), (0.019347705, -0.04244453, 0.0012845122), (0.019316733, -0.043990925, 0.0004399977), (0.019320741, -0.042543743, 0.00017058897)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_030_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 1, 2, 3, 0, 2, 3, 0, 1, 4, 1, 2, 4, 3, 5, 4, 3, 1, 6, 4, 5, 6, 4, 2, 6, 3, 5, 6, 3, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.048040804, 0.044150118, 0.0003204505), (-0.04806576, 0.04409399, -0.0009793243), (-0.04803279, 0.050221324, -0.00018783058), (-0.06750099, 0.044130806, 0.00006851332), (-0.067524634, 0.04415843, -0.001309594), (-0.0675322, 0.047116626, -0.00076141395), (-0.06751585, 0.050221324, -0.00046949316)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_031_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 1, 0, 4, 3, 5, 6, 1, 0, 6, 1, 5, 2, 1, 5, 2, 3, 5, 2, 3, 1, 7, 4, 5, 7, 6, 5, 7, 6, 0, 7, 3, 0, 7, 4, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.03159248, -0.03812203, -0.0010739313), (-0.03158221, -0.04265291, -0.0004157319), (-0.031537384, -0.042349037, 0.00048444833), (-0.03154898, -0.03791926, 0.0009925774), (-0.021071361, -0.037941646, 0.0011907637), (-0.021061765, -0.042377103, 0.0006899058), (-0.021101106, -0.04264245, -0.00035955466), (-0.021091614, -0.03812203, -0.0009221224)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_032_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 0, 3, 2, 4, 2, 1, 4, 3, 2, 4, 0, 1, 4, 0, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.06603164, -0.042500008, -0.0010875064), (-0.08377196, -0.042613126, -0.0007045046), (-0.06152627, -0.042478636, 0.00011250873), (-0.06154888, -0.0483692, -0.00038322984), (-0.08342351, -0.048033297, -0.000699467)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_033_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 6, 1, 3, 2, 1, 3, 2, 6, 8, 6, 1, 0, 3, 1, 0, 3, 4, 0, 8, 1, 7, 6, 4, 7, 3, 4, 7, 3, 6, 5, 6, 4, 5, 8, 6, 5, 0, 4, 5, 0, 8]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.040561337, -0.04122011, -0.00075277814), (-0.052564807, -0.040986583, -0.0010236572), (-0.05255093, -0.03812203, -0.0013769236), (-0.040574674, -0.03812203, -0.0012037852), (-0.040533345, -0.03937417, 0.00065677066), (-0.04055387, -0.04102163, 0.0004665214), (-0.052531265, -0.037879176, 0.00068575284), (-0.040536065, -0.037896387, 0.00082678284), (-0.05253956, -0.04100533, 0.000324602)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_034_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 2, 1, 4, 2, 1, 4, 3, 2, 0, 3, 1, 6, 4, 7, 6, 4, 1, 5, 3, 7, 5, 4, 7, 5, 4, 3, 8, 0, 1, 8, 6, 1, 8, 6, 7, 8, 3, 7, 8, 0, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.04052954, -0.040851105, 0.00048660694), (-0.031540778, -0.040871255, 0.00065443077), (-0.03154898, -0.03791926, 0.0009925774), (-0.040536065, -0.037896387, 0.00082678284), (-0.03159248, -0.03812203, -0.0010739313), (-0.040574674, -0.03812203, -0.0012037852), (-0.03158045, -0.041207835, -0.0006880452), (-0.040574763, -0.03950055, -0.001079648), (-0.040561337, -0.04122011, -0.00075277814)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_035_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 3, 0, 4, 3, 0, 4, 1, 0, 2, 1, 3, 2, 4, 3, 2, 4, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.06154888, -0.0483692, -0.00038322984), (-0.06152627, -0.042478636, 0.00011250873), (-0.052538387, -0.042483013, 0.00015415663), (-0.05252389, -0.047106102, -0.00025275737), (-0.05407488, -0.047809336, 0.0004993749)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_036_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 0, 2, 3, 0, 2, 3, 1, 2, 3, 1, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.04803279, 0.050221324, -0.00018783058), (-0.081398234, 0.051487204, -0.0006701881), (-0.082486175, 0.050221324, -0.0006859163), (-0.04806623, 0.050954115, -0.0010884342)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_037_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 3, 2, 6, 7, 2, 6, 3, 2, 1, 7, 2, 1, 0, 2, 1, 4, 7, 1, 4, 0, 5, 6, 3, 5, 4, 7, 5, 6, 7, 5, 4, 0, 5, 0, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.00611046, 0.029258493, 0.0015396824), (-0.006104062, 0.04259408, 0.0010970753), (-0.0061212927, 0.04282527, -0.0006940313), (-0.0061212927, 0.029258493, -0.0007056993), (0.019339086, 0.029258493, 0.0019076015), (0.019328253, 0.029258493, -0.00033778013), (0.019328168, 0.042757824, -0.00033182063), (0.0193457, 0.04262368, 0.0014606712)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_038_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 6, 5, 4, 6, 1, 4, 6, 5, 4, 3, 1, 4, 3, 5, 2, 6, 1, 2, 3, 6, 0, 3, 1, 0, 2, 1, 0, 2, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.025579851, -0.042532597, 0.00058226683), (-0.025593007, -0.042646933, -0.00038363063), (-0.02555386, -0.04814666, 0.0001371431), (-0.015083911, -0.04238903, 0.0007955432), (-0.015111018, -0.042634, -0.00031413024), (-0.015081508, -0.043867514, 0.00062856154), (-0.015118528, -0.04860307, 0.00020498698)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_039_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [7, 0, 1, 3, 2, 4, 3, 0, 1, 3, 2, 1, 5, 7, 0, 6, 2, 1, 6, 7, 1, 6, 2, 4, 6, 5, 4, 6, 5, 7, 5, 3, 0, 5, 3, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.005865797, -0.021651236, 0.0017128207), (0.0058698864, -0.03946595, 0.0014273254), (0.0058549643, -0.039619375, -0.0005325609), (0.0058549643, -0.021651236, -0.00053256087), (-0.0061212927, -0.021651236, -0.0007056994), (-0.00611046, -0.021651236, 0.0015396823), (-0.0061212927, -0.039619375, -0.0007056993), (-0.0061064814, -0.039446484, 0.0012571061)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_040_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 2, 3, 5, 4, 3, 5, 2, 1, 5, 4, 2, 0, 2, 3, 0, 2, 1, 0, 5, 3, 0, 5, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.012104021, -0.048602328, 0.0003315849), (-0.012094637, -0.039436873, 0.0011720398), (-0.015088716, -0.039432067, 0.0011295066), (-0.015118528, -0.04860307, 0.00020498698), (-0.015103485, -0.039619375, -0.00083555316), (-0.012109421, -0.039619375, -0.00079226855)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_041_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [5, 1, 0, 4, 5, 0, 4, 1, 2, 4, 5, 1, 3, 1, 0, 3, 1, 2, 3, 4, 0, 3, 4, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.0061394586, 0.051532548, 0.00033479565), (-0.006104062, 0.04259408, 0.0010970753), (0.0013808722, 0.042602226, 0.0012040011), (0.0013661182, 0.051518615, 0.0005263204), (0.0013638468, 0.04280533, -0.0005869467), (-0.0061212927, 0.04282527, -0.0006940313)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_042_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 0, 2, 1, 0, 3, 4, 1, 3, 5, 0, 2, 5, 0, 3, 5, 4, 3, 5, 1, 2, 5, 4, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.058533035, -0.038046226, 0.00063310773), (-0.05853906, -0.03812203, -0.0014634929), (-0.0837919, -0.038121182, -0.0007047927), (-0.058531612, -0.04247979, 0.0001225414), (-0.05856138, -0.04246426, -0.0009208545), (-0.07937234, -0.042615827, -0.00096829236)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_043_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 2, 3, 5, 4, 3, 5, 2, 1, 5, 4, 2, 0, 2, 3, 0, 2, 1, 0, 5, 3, 0, 5, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.0013692664, -0.048599023, 0.0005263657), (0.0013787135, -0.039458495, 0.001363439), (-0.0061064814, -0.039446484, 0.0012571061), (-0.006136336, -0.048600864, 0.0003348408), (-0.0061212927, -0.039619375, -0.0007056993), (0.001363868, -0.039619375, -0.0005974878)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_044_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 3, 7, 6, 7, 8, 2, 3, 4, 5, 1, 0, 6, 3, 7, 6, 3, 4, 2, 1, 0, 2, 1, 3, 5, 6, 8, 5, 2, 0, 5, 6, 4, 5, 2, 4, 5, 7, 8, 5, 1, 7]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.07770083, -0.017160695, 0.0019737352), (0.07770179, -0.03662476, 0.0019899958), (0.077754, -0.017160695, 0.0012629916), (0.077772684, -0.03662458, 0.0010423643), (0.07777507, -0.017160695, 0.001030515), (0.07919791, -0.017160695, 0.0019216106), (0.082189865, -0.017160695, 0.0015357409), (0.08365921, -0.036628205, 0.0017160157), (0.083666176, -0.017160695, 0.0017161164)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_044_001" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [8, 10, 9, 8, 10, 11, 2, 7, 0, 2, 8, 11, 2, 7, 11, 2, 8, 5, 2, 3, 1, 2, 1, 0, 4, 8, 5, 4, 8, 9, 4, 2, 5, 4, 2, 3, 6, 4, 9, 6, 3, 1, 6, 10, 9, 6, 4, 3, 6, 7, 0, 6, 1, 0, 6, 7, 11, 6, 10, 11]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.07769986, 0.002306817, 0.0019574717), (0.07770083, -0.017160695, 0.0019737352), (0.07773531, 0.002306817, 0.0014836598), (0.077754, -0.017160695, 0.0012629916), (0.07777507, -0.017160695, 0.001030515), (0.07777745, 0.002306817, 0.0010186635), (0.07919791, -0.017160695, 0.0019216106), (0.0806943, 0.002306817, 0.0018532131), (0.08072052, 0.002306817, 0.0013554661), (0.082189865, -0.017160695, 0.0015357409), (0.083666176, -0.017160695, 0.0017161164), (0.08367314, 0.002306817, 0.001716217)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_044_002" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [6, 10, 8, 6, 10, 11, 2, 9, 0, 2, 6, 11, 2, 9, 11, 2, 6, 5, 2, 3, 1, 2, 1, 0, 4, 6, 5, 4, 6, 8, 4, 2, 5, 4, 2, 3, 7, 4, 8, 7, 3, 1, 7, 10, 8, 7, 4, 3, 7, 9, 0, 7, 1, 0, 7, 9, 11, 7, 10, 11]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.0776989, 0.02177433, 0.0019412084), (0.07769986, 0.002306817, 0.0019574717), (0.077716626, 0.02177433, 0.0017043282), (0.07773531, 0.002306817, 0.0014836598), (0.07777745, 0.002306817, 0.0010186635), (0.07777984, 0.02177433, 0.001006812), (0.07925118, 0.02177433, 0.0011751913), (0.0806943, 0.002306817, 0.0018532131), (0.08072052, 0.002306817, 0.0013554661), (0.082190685, 0.021774327, 0.0017848157), (0.08367314, 0.002306817, 0.001716217), (0.08368011, 0.02177433, 0.0017163176)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_044_003" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 8, 0, 7, 6, 8, 1, 2, 0, 5, 3, 4, 1, 6, 8, 1, 8, 0, 3, 4, 0, 3, 2, 0, 5, 1, 6, 5, 7, 6, 5, 1, 2, 5, 3, 2, 5, 4, 8, 5, 7, 8]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.07769794, 0.041237593, 0.0019249484), (0.0776989, 0.02177433, 0.0019412084), (0.077716626, 0.02177433, 0.0017043282), (0.07777984, 0.02177433, 0.001006812), (0.07778222, 0.041236755, 0.0009949636), (0.07925118, 0.02177433, 0.0011751913), (0.082190685, 0.021774327, 0.0017848157), (0.08368011, 0.02177433, 0.0017163176), (0.083687074, 0.04124184, 0.0017164183)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_045_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 5, 0, 3, 5, 4, 6, 3, 2, 6, 3, 4, 3, 1, 0, 3, 1, 2, 7, 1, 0, 7, 5, 0, 7, 1, 2, 7, 6, 2, 7, 5, 4, 7, 6, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.005865797, 0.029258493, 0.0017128207), (0.0058549643, 0.029258493, -0.00053256087), (-0.021091614, 0.029258493, -0.0009221224), (-0.02108078, 0.029258493, 0.0013232594), (-0.02108078, -0.021651236, 0.0013232592), (0.005865797, -0.021651236, 0.0017128207), (-0.021091614, -0.021651236, -0.0009221224), (0.0058549643, -0.021651236, -0.00053256087)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_046_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [6, 4, 5, 3, 4, 5, 7, 1, 5, 7, 6, 5, 0, 1, 5, 0, 3, 5, 0, 1, 2, 0, 3, 2, 8, 6, 4, 8, 3, 4, 8, 3, 2, 8, 7, 6, 8, 1, 2, 8, 7, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.0510619, 0.044103432, -0.0010290345), (-0.05103651, 0.044146895, 0.00028072056), (-0.051019873, 0.04253487, 0.00041672515), (-0.051053897, 0.041237254, -0.0013552814), (-0.055544995, 0.041237254, -0.0014202083), (-0.055552416, 0.04411957, -0.0011130936), (-0.055530414, 0.041168835, 0.00047474817), (-0.05552721, 0.044142596, 0.00022530124), (-0.051021405, 0.041048076, 0.00054195774)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_047_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 0, 1, 5, 2, 1, 4, 2, 0, 3, 0, 1, 3, 5, 1, 3, 4, 0, 3, 5, 2, 3, 4, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.029833227, 0.048440784, 0.001027302), (0.025301985, 0.04861296, 0.00074456783), (0.025333818, 0.042630922, 0.0015473301), (0.029807465, 0.042730562, -0.00018540013), (0.029824905, 0.042636357, 0.0016123242), (0.025316337, 0.042742245, -0.00024815177)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_048_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 2, 1, 0, 2, 1, 0, 4, 2, 3, 4, 1, 3, 0, 1, 3, 0, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.0061242445, 0.048628613, -0.00040697402), (-0.012127566, 0.05154366, 0.00024822677), (-0.006094251, 0.050221324, 0.00041846724), (-0.012105362, 0.048581727, 0.0004060326), (-0.0060964907, 0.04836026, 0.000526737)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_049_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 0, 1, 3, 0, 1, 3, 2, 0, 4, 2, 1, 4, 3, 1, 4, 3, 2]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.012105362, 0.048581727, 0.0004060326), (-0.021105342, 0.04868884, 0.000088947934), (-0.012127566, 0.05154366, 0.00024822677), (-0.021061573, 0.051466014, 0.00090103823), (-0.02105783, 0.05142838, 0.000119123695)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_050_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 2, 5, 1, 0, 3, 1, 2, 3, 4, 0, 3, 4, 2, 5, 4, 2, 3, 4, 1, 5, 4, 1, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.035812855, -0.04099203, 0.0016821079), (0.029824667, -0.04098256, 0.0015981578), (0.029812776, -0.04855881, 0.000937568), (0.035822514, -0.048545003, 0.0010244497), (0.03579202, -0.04105245, 0.00013807812), (0.029803922, -0.04106849, 0.000051933333)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_051_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 5, 4, 3, 1, 2, 3, 5, 1, 0, 1, 2, 0, 3, 4, 0, 3, 2, 0, 5, 4, 0, 5, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.025593007, -0.042646933, -0.00038363063), (-0.025579851, -0.042532597, 0.00058226683), (-0.02555386, -0.04814666, 0.0001371431), (-0.031526245, -0.047839984, 0.00005080145), (-0.03158221, -0.04265291, -0.0004157319), (-0.031566877, -0.04251902, 0.0004642995)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_052_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [6, 4, 1, 2, 4, 1, 2, 0, 1, 2, 0, 3, 5, 0, 1, 5, 6, 1, 7, 6, 4, 7, 2, 4, 7, 2, 3, 7, 5, 6, 7, 0, 3, 7, 5, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.052548543, -0.04265346, 0.00013442569), (-0.05856138, -0.04246426, -0.0009208545), (-0.05255093, -0.03812203, -0.0013769236), (-0.05253005, -0.039356798, 0.00051503396), (-0.05853906, -0.03812203, -0.0014634929), (-0.058531612, -0.04247979, 0.0001225414), (-0.058533035, -0.038046226, 0.00063310773), (-0.052531265, -0.037879176, 0.00068575284)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_053_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 0, 5, 1, 0, 5, 7, 6, 3, 7, 4, 3, 7, 6, 5, 7, 4, 5, 2, 1, 5, 2, 6, 3, 2, 6, 5, 2, 1, 0, 2, 4, 3, 2, 4, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.036076978, 0.050221324, -0.000098005396), (-0.036069438, 0.044338353, -0.00076874136), (-0.037581965, 0.04406744, -0.0008361293), (-0.0405782, 0.044074375, -0.0008727884), (-0.040568072, 0.050221324, -0.00016293231), (-0.036037877, 0.044039935, 0.0005086059), (-0.037534818, 0.04403787, 0.00048413224), (-0.040554207, 0.044159226, 0.00042714647)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_054_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 3, 4, 0, 1, 4, 0, 1, 3, 2, 3, 4, 2, 1, 4, 2, 1, 3]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.083687074, 0.04124184, 0.0017164183), (0.08068944, 0.04123748, 0.0015039997), (0.08071385, 0.048694536, 0.0015488294), (0.08370939, 0.048728492, 0.0017167409), (0.080563866, 0.04123845, 0.0024647296)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_055_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 0, 2, 3, 1, 2, 3, 1, 0, 4, 0, 2, 4, 3, 2, 4, 3, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.08072939, 0.04860945, 0.0017249418), (0.07322862, 0.04870611, 0.0014434315), (0.07316648, 0.04123813, 0.0020556478), (0.07322141, 0.041237254, 0.00044134294), (0.08068944, 0.04123748, 0.0015039997)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_056_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 1, 2, 3, 0, 1, 5, 1, 2, 5, 3, 6, 5, 0, 2, 5, 3, 0, 4, 5, 6, 4, 5, 1, 4, 3, 6, 4, 3, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.040554207, 0.044159226, 0.00042714647), (-0.0405782, 0.044074375, -0.0008727884), (-0.040538937, 0.05093798, -0.00007949326), (-0.048040804, 0.044150118, 0.0003204505), (-0.04806576, 0.04409399, -0.0009793243), (-0.04804118, 0.050953697, -0.00018795182), (-0.048070155, 0.04553904, -0.0007044665)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_057_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [4, 5, 3, 0, 5, 3, 0, 5, 1, 0, 2, 3, 0, 2, 1, 6, 2, 3, 6, 4, 3, 6, 2, 1, 6, 5, 1, 6, 4, 5]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.05226296, 0.041237254, 0.00013835049), (0.052299958, 0.041051026, 0.0020711278), (0.04631182, 0.041043796, 0.0019851667), (0.0447778, 0.041237254, 0.00003013896), (0.04478253, 0.04870949, 0.0012001932), (0.05226773, 0.048726458, 0.0013056753), (0.044793297, 0.041167032, 0.001952847)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_058_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [7, 6, 0, 1, 4, 2, 3, 7, 0, 5, 4, 2, 1, 6, 4, 1, 6, 0, 3, 1, 0, 3, 1, 2, 5, 3, 2, 5, 3, 7, 5, 6, 4, 5, 7, 6]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.021091614, -0.033629995, -0.00092212233), (-0.0061212927, -0.033629995, -0.0007056993), (-0.00611046, -0.033629995, 0.0015396823), (-0.02108078, -0.033629995, 0.0013232592), (-0.0061212927, -0.021651236, -0.0007056994), (-0.00611046, -0.021651236, 0.0015396823), (-0.021091614, -0.021651236, -0.0009221224), (-0.02108078, -0.021651236, 0.0013232592)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_059_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 0, 1, 3, 2, 1, 3, 2, 0, 4, 0, 1, 4, 3, 1, 4, 3, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.080733076, -0.04842629, 0.001673713), (0.073173635, -0.04112061, 0.0021169293), (0.07322754, -0.048448935, 0.0014821889), (0.0732381, -0.041228443, 0.00069023273), (0.080688275, -0.041117866, 0.0015129868)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_060_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [2, 1, 7, 2, 6, 7, 4, 0, 1, 4, 6, 7, 3, 2, 6, 3, 0, 1, 3, 2, 1, 5, 1, 7, 5, 4, 7, 5, 4, 1, 3, 4, 0, 3, 4, 6]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.012098588, -0.033629995, 0.001453113), (-0.012094637, -0.039436873, 0.0011720398), (-0.012109421, -0.039619375, -0.00079226855), (-0.012109421, -0.033629995, -0.00079226855), (-0.02108078, -0.033629995, 0.0013232592), (-0.021068163, -0.03942013, 0.001023811), (-0.021091614, -0.033629995, -0.00092212233), (-0.021097744, -0.039750736, -0.00090048613)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_061_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [1, 2, 5, 1, 0, 3, 1, 2, 3, 4, 0, 3, 4, 2, 5, 4, 2, 3, 4, 1, 5, 4, 1, 0]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.019347705, -0.04244453, 0.0012845122), (0.013359884, -0.042435054, 0.0012005097), (0.013345523, -0.048596084, 0.00069950416), (0.019355247, -0.048582833, 0.0007863856), (0.019320741, -0.042543743, 0.00017058897), (0.013332754, -0.04255976, 0.00008455395)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_062_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [3, 0, 1, 7, 3, 4, 5, 0, 1, 5, 3, 4, 5, 3, 0, 2, 3, 1, 2, 7, 1, 2, 7, 3, 6, 7, 1, 6, 5, 1, 6, 7, 4, 6, 5, 4]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(0.073178254, 0.033722475, 0.0021020488), (0.07316648, 0.04123813, 0.0020556478), (0.07322141, 0.041237254, 0.00044134294), (0.07322141, 0.03375053, 0.00044134285), (0.07777977, 0.03375005, 0.0010071484), (0.07766769, 0.03372109, 0.0019940336), (0.07769794, 0.041237593, 0.0019249484), (0.077492714, 0.04123919, 0.00093671796)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+
+        def Mesh "gpu_hull_063_000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [5, 4, 6, 7, 1, 6, 7, 4, 6, 7, 0, 1, 7, 0, 4, 2, 1, 6, 2, 5, 6, 3, 2, 5, 3, 5, 4, 3, 0, 4, 3, 0, 1, 3, 2, 1]
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            custom int physxConvexHullCollision:hullVertexLimit = 64
+            custom float physxConvexHullCollision:minThickness = 0
+            point3f[] points = [(-0.015088716, -0.039432067, 0.0011295066), (-0.015083911, -0.04238903, 0.0007955432), (-0.015111018, -0.042634, -0.00031413024), (-0.015103485, -0.039619375, -0.00083555316), (-0.021068163, -0.03942013, 0.001023811), (-0.021097744, -0.039750736, -0.00090048613), (-0.021101106, -0.04264245, -0.00035955466), (-0.021061765, -0.042377103, 0.0006899058)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "invisible"
+        }
+    }
+}
+

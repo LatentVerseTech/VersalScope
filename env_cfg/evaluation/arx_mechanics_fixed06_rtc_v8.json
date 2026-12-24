@@ -1,0 +1,77 @@
+{
+  "revision": "arx-mechanics-fixed06-rtc-v8",
+  "action_anchor_mode": "measured",
+  "gripper_state_source": "previous_command",
+  "state_comparison_revision": "wrist-only-training-gripper-v1",
+  "basis": "Same mild body mechanics as v7. User reports typical real inference ~0.6s; use that fixed modeled delay, plus separate 20ms command transport. Actual shared-GPU RPC duration is logged only. RTC-trained checkpoints condition on queued EEF commands re-encoded in the current frame, execute those commands during the modeled delay, and use only the new suffix. Other checkpoints hold their last target during inference. Event-time replay, not wall-clock 1x. Hardware parameters remain explicit assumptions, not identified ARX parameters.",
+  "gravity_compensation_fraction": 0.9,
+  "latency_mode": "fixed",
+  "inference_delay_s": 0.6,
+  "inference_jitter_std_s": 0.0,
+  "chunk_upload_delay_s": 0.02,
+  "chunk_upload_jitter_std_s": 0.0,
+  "observation_delay_s": 0.04,
+  "observation_jitter_std_s": 0.02,
+  "observation_delay_scope": "vision",
+  "eef_bias_position_std_m": 0.002,
+  "eef_bias_rotation_std_deg": 0.5,
+  "eef_noise_position_std_m": 0.0,
+  "eef_noise_rotation_std_deg": 0.0,
+  "gripper_noise_std": 0.0,
+  "servo_bias_std_deg": 0.35,
+  "servo_bias_limit_deg": 0.75,
+  "motor_jitter_std_deg": 0.0,
+  "motor_jitter_correlation_s": 0.0,
+  "budget": "model_action_ticks",
+  "seed": 0,
+  "mechanics": {
+    "seed": 0,
+    "command_delay_s": 0.008,
+    "torque_time_constant_s": 0.004,
+    "full_torque_rise_s": 0.02,
+    "reversal_lost_motion_deg": 0.1,
+    "encoder_resolution_deg": 0.02,
+    "gain_scale_range": [
+      0.95,
+      1.05
+    ],
+    "motor_strength_range": [
+      0.95,
+      1.0
+    ],
+    "friction_scale_range": [
+      0.9,
+      1.1
+    ],
+    "static_friction_nm": [
+      0.08,
+      0.1,
+      0.08,
+      0.035,
+      0.025,
+      0.018
+    ],
+    "dynamic_friction_nm": [
+      0.06,
+      0.075,
+      0.06,
+      0.02625,
+      0.01875,
+      0.0135
+    ],
+    "viscous_friction_nms_per_rad": [
+      0.015,
+      0.02,
+      0.015,
+      0.008,
+      0.006,
+      0.004
+    ],
+    "gripper_strength_range": [
+      0.85,
+      0.95
+    ],
+    "gripper_finger_speed_m_s": 0.04
+  },
+  "rtc_for_trained_models": true
+}

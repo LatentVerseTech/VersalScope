@@ -1,0 +1,16 @@
+{
+  "revision": "arx-factory-timed-v2",
+  "action_anchor_mode": "commanded",
+  "basis": "Same assumed timing/readout uncertainty as measured; harness1 last-issued-command FK for current model state and relative-action anchor. RGB/history/IK remain measured.",
+  "inference_delay_s": 0.4,
+  "inference_jitter_std_s": 0.08,
+  "chunk_upload_delay_s": 0.04,
+  "chunk_upload_jitter_std_s": 0.01,
+  "observation_delay_s": 0.04,
+  "eef_bias_position_std_m": 0.002,
+  "eef_bias_rotation_std_deg": 0.3,
+  "eef_noise_position_std_m": 0.001,
+  "eef_noise_rotation_std_deg": 0.1,
+  "budget": "elapsed_control_ticks",
+  "seed": 0
+}

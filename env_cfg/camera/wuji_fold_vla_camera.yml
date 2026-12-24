@@ -1,0 +1,35 @@
+# Strict online VLA camera boundary: exactly one head RGB and two rigidly
+# wrist-mounted RGB streams.  No global/debug camera is created for this run.
+default_frequency: 25
+annotator:
+  common:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_head:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_left_wrist:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_right_wrist:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+
+cam_head:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    # A short neck boom places the optical centre in front of the shoulder
+    # rail.  At y=-.52 the camera sits inside the lateral mounting block and
+    # produces an all-black image; y=-.32 clears that rail while remaining a
+    # genuinely low, operator-like viewpoint rather than an overhead camera.
+    pos: [0.0, -0.32, 1.25]
+    ori: [30.0, 0.0, 0.0]

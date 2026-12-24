@@ -1,0 +1,55 @@
+# WUJI garment-folding camera.
+#
+# The primary stream is a torso/head camera ahead of the central shoulder
+# column. It looks forward over both laterally mounted shoulders, matching the
+# viewpoint of a person looking down at the work surface.
+# Each palm also exposes a D435/pinhole stream: those are the DexVerse-style
+# ego observations and are saved as separate MP4s by the evaluation client.
+annotator:
+  common:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_head:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_left_wrist:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_right_wrist:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+  cam_global:
+    enabled: True
+    rgb_capture:
+      type: rgb
+      device: cpu
+
+cam_head:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    # The optical centre is 440 mm ahead of the torso column and 200 mm ahead
+    # of the shoulder rail.  This clears the physical mounting block while
+    # retaining a low operator eye line instead of an overhead camera.
+    pos: [0.0, -0.32, 1.25]
+    ori: [30.0, 0.0, 0.0]
+
+# Presentation/debug view only: a fixed front-right three-quarter camera that
+# shows the shared column, both lateral Panda bases, the complete arm chains,
+# both WUJI hands, and the garment work area in one image.  It is deliberately
+# world-mounted and never used as a wrist/ego observation substitute.
+cam_global:
+  camera:
+    type: third_view
+    mesh: pinhole
+    pos: [1.65, 0.75, 1.55]
+    # USD optical axis is local -Z; this quaternion looks at [0,-0.25,0.82].
+    ori: [0.40378223, 0.27894274, 0.49522956, 0.71686717]

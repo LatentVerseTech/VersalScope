@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# External simulator & robot binary assets (downloaded separately; see docs/ASSETS.md)
+Assets/
+external/
+
+# Runtime caches, outputs, and recordings
+.cache/
+runs/
+outputs/
+eval_result/
+*.mp4
+*.webm
+*.mkv
+*.log
+*.pending
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

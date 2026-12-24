@@ -1,0 +1,11 @@
+# Table-ready home and public relative shoulder mounts live in configuration.json.
+# Table/world anchor is a benchmark installation, not factory calibration.
+robots:
+- robot_type: arm
+  robot_name: tianji_marvin_left
+  coupled: false
+  grasp_perfect_direction: top_down_little_right
+- robot_type: arm
+  robot_name: tianji_marvin_right
+  coupled: false
+  grasp_perfect_direction: top_down_little_left

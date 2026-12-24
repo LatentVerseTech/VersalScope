@@ -1,0 +1,23 @@
+# Shared tabletop installation, not a factory camera calibration.
+annotator:
+  common:
+    enabled: true
+    rgb_capture: {type: rgb, device: cpu}
+  cam_head:
+    enabled: true
+    rgb_capture: {type: rgb, device: cpu}
+  cam_left_wrist:
+    enabled: true
+    rgb_capture: {type: rgb, device: cpu}
+  cam_right_wrist:
+    enabled: true
+    rgb_capture: {type: rgb, device: cpu}
+cam_head:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    pos: [0.0, -0.25, 1.55]
+    ori: [18.0, 0.0, 0.0]
+    visual_mount:
+      scene_label: camera_stand
+      prims: [head_housing]

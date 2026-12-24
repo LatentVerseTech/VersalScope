@@ -1,0 +1,35 @@
+#usda 1.0
+(
+    customLayerData = {
+        string revision = "tianji-tcp-marker-v1"
+        string description = "Disable microscopic ~10um CAD TCP coordinate marker collider while preserving all physical arm, flange, and finger collisions."
+    }
+    defaultPrim = "tianji_marvin_left"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "tianji_marvin_left" (
+    prepend references = @${TIANJI_BASE_USD_LEFT}@</tianji_marvin_left>
+)
+{
+    over "Link7_L" (
+        instanceable = false
+    )
+    {
+        over "collisions" (
+            instanceable = false
+        )
+        {
+            over "TCP_Link_L" (
+                instanceable = false
+            )
+            {
+                over "node_STL_BINARY_"
+                {
+                    bool physics:collisionEnabled = false
+                }
+            }
+        }
+    }
+}

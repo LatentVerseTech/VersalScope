@@ -1,0 +1,25 @@
+robots:
+  - {
+    robot_type: arm,
+    robot_name: franka_wuji_left,
+    side: left,
+    coupled: False,
+    # Episode-900's complete 1113-waypoint teacher audit selects a forward
+    # shoulder crossbeam: the torso remains at y=-0.76 outside the table while
+    # a 24 cm upper boom carries both horizontal Panda bases to y=-0.52.  This
+    # is the human-like central-column layout, not two floor pedestals.  At
+    # z=1.20 every arm/hand sphere clears the real z=.765 tabletop; the audit's
+    # minimum table clearance is 1.52 mm and cross-arm clearance is 88.19 mm.
+    default_root_pos: [-0.16, -0.52, 1.20],
+    default_root_rot: [0.7071068, 0.0, -0.7071068, 0.0],
+    grasp_perfect_direction: "top_down_little_right"
+  }
+  - {
+    robot_type: arm,
+    robot_name: franka_wuji_right,
+    side: right,
+    coupled: False,
+    default_root_pos: [0.16, -0.52, 1.20],
+    default_root_rot: [0.7071068, 0.0, 0.7071068, 0.0],
+    grasp_perfect_direction: "top_down_little_left"
+  }

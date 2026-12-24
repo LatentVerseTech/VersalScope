@@ -1,0 +1,21 @@
+{
+    "dual_tianji_marvin": {"arm_dim": [7, 7], "ee_dim": [1, 1]},
+    "dual_franka_robotiq": {"arm_dim": [7, 7], "ee_dim": [1, 1]},
+    "dual_franka_robotiq_aligned": {"arm_dim": [7, 7], "ee_dim": [1, 1]},
+    "dual_rizon4_wuji": {
+        "arm_dim": [7, 7],
+        "ee_dim": [20, 20]
+    },
+    "dual_x5": {
+        "arm_dim": [6, 6],
+        "ee_dim": [1, 1]
+    },
+    "dual_ur10e_wuji": {
+        "arm_dim": [6, 6],
+        "ee_dim": [20, 20]
+    },
+    "dual_franka_wuji": {
+        "arm_dim": [7, 7],
+        "ee_dim": [20, 20]
+    }
+}

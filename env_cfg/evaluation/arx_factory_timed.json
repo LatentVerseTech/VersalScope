@@ -1,0 +1,14 @@
+{
+  "revision": "arx-factory-timed-v2",
+  "action_anchor_mode": "measured",
+  "basis": "ARX X5 factory drive. Timing values are reproducible simulation assumptions pending hardware measurements.",
+  "inference_delay_s": 0.4,
+  "chunk_upload_delay_s": 0.04,
+  "observation_delay_s": 0.04,
+  "eef_bias_position_std_m": 0.0,
+  "eef_bias_rotation_std_deg": 0.0,
+  "eef_noise_position_std_m": 0.0,
+  "eef_noise_rotation_std_deg": 0.0,
+  "budget": "elapsed_control_ticks",
+  "seed": 0
+}

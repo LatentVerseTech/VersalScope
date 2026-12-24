@@ -1,0 +1,33 @@
+# Relative bases from released local RoboMIND calibration; common world anchor is ours.
+robots:
+- robot_type: arm
+  robot_name: franka_robotiq
+  coupled: false
+  default_root_pos:
+  - -0.532014357753249
+  - -0.45000283640062316
+  - 0.7962938163904928
+  default_root_rot:
+  - 0.7130598815068423
+  - 0.014317823768575735
+  - 0.006939707118865934
+  - 0.7009225676015035
+  grasp_perfect_direction: top_down_little_right
+  # Use the source asset's normal-side camera, not wrist_camera_flipped.
+  wrist_camera_prim: wrist_camera
+  wrist_camera_type: franka_wrist_rgb
+- robot_type: arm
+  robot_name: franka_robotiq
+  coupled: false
+  default_root_pos:
+  - 0.532014357753249
+  - -0.4499971635993769
+  - 0.765
+  default_root_rot:
+  - 0.7071067811865477
+  - 0.0
+  - 0.0
+  - 0.7071067811865475
+  grasp_perfect_direction: top_down_little_left
+  wrist_camera_prim: wrist_camera
+  wrist_camera_type: franka_wrist_rgb

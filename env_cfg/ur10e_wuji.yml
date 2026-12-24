@@ -1,0 +1,25 @@
+config_name: ur10e_wuji
+# Layouts are scene-only and are intentionally reused from the official
+# arx_x5 fold_clothes_random release.  They contain no robot geometry.
+layout_config_name: arx_x5
+# Task metadata defaults to dual_x5. Keep this selected robot embodiment when
+# process_config() applies the fold task's shared scene/reward settings.
+lock_robot_config: true
+
+config:
+  sim: sim_config
+  scene: wuji_fold
+  robot: dual_ur10e_wuji
+  camera: wuji_fold_camera
+
+observation:
+  collect_freq: 25
+  robot:
+    joint_states: true
+    world_ee_state: true
+  vision:
+    approximate_depth: false
+    depth: false
+    intrinsic_matrix: false
+    extrinsic_matrix: false
+    shape: true

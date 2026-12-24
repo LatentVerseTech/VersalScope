@@ -1,0 +1,20 @@
+config_name: dual_tianji_marvin
+layout_config_name: arx_x5
+lock_robot_config: true
+lock_camera_config: true
+config:
+  sim: sim_config
+  scene: tianji_tabletop
+  robot: dual_tianji_marvin
+  camera: tianji_tabletop
+observation:
+  collect_freq: 25
+  robot:
+    joint_states: true
+    world_ee_state: true
+  vision:
+    approximate_depth: false
+    depth: false
+    intrinsic_matrix: true
+    extrinsic_matrix: true
+    shape: true

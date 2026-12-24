@@ -1,0 +1,73 @@
+Room:
+  # The replay still supplies the released per-seed object poses.  The
+  # presentation block below swaps only the room/material appearance for a
+  # neutral DexVerse-like workbench view.
+  default: "Simple_Room_nolight"
+  default_pos: [0.0, 0.0, 0.0]
+  default_ori: [1.0, 0.0, 0.0, 0.0]
+  scale: [0.5, 0.5, 0.5]
+
+Table:
+  # A desaturated ash worktop keeps a domestic folding-table appearance but
+  # avoids the yellow clipping and oversized grain of the original oak.
+  default: material_0111
+  scale: [1.4, 1.1, 0.05]
+  default_pos: [0.0, -0.05, 0.74]
+  default_ori: [1.0, 0.0, 0.0, 0.0]
+
+Background:
+  # The original 500 dome intensity clips the oak and white arm shells in
+  # RGB.  This keeps texture detail while retaining a well-lit work surface.
+  intensity: 300
+  default: "brown_photostudio_02_4k.hdr"
+
+Ground:
+  geometry: "cube"
+  thickness: 0.1
+  axis: "Z"
+  default_pos: [0.0, 0.0, 0.0]
+  materials:
+    type: mdl
+    default: material_0024
+  physics_material:
+    static_friction: 1.0
+    dynamic_friction: 1.0
+    restitution: 0.0
+    friction_combine_mode: "multiply"
+    restitution_combine_mode: "multiply"
+    compliant_contact_stiffness: 0.0
+    compliant_contact_damping: 0.0
+
+# The camera stand remains in the replay layout for collision/layout parity,
+# but its visual subtree is hidden by LayoutManager.  The two WUJI cameras are
+# physical palm-mounted sensors, so the released X5 fixture is not part of the
+# WUJI presentation.
+presentation:
+  neutral_visuals: true
+  hide_camera_stand: true
+  room: "Simple_Room_nolight"
+  table_material: "material_0111"
+  ground_material: "material_0024"
+  background_intensity: 300
+  # Linear RGB: blue cloth separates the hem from silver fingers and wood.
+  garment_color: [0.025, 0.16, 0.42]
+
+Geometry:
+  -
+    common:
+      xlim: [0.0, 0.0]
+      ylim: [-0.47, -0.47]
+      zlim: [0.715, 0.715]
+      qpos: [0.707, -0.707, 0.0, 0.0]
+      rotate_rand: False
+      relative_plane: "Ground"
+
+    category:
+      -
+        name: "camera_stand"
+        index: [0]
+
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["camera_stand"]

@@ -1,0 +1,12 @@
+policy_name: versalscope_policy
+protocol: ws
+host: 127.0.0.1
+port: 8765
+bench_name: RoboDojo
+env_cfg_type: arx_x5_codex
+action_type: ee
+seed: 0
+eval_batch: false
+request_timeout_s: 300.0
+chunk_size: 16
+mode: hold

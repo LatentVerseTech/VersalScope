@@ -1,0 +1,108 @@
+{
+  "default": {
+    "dual_franka_robotiq": {
+      "asset_overlay": "assets_overlays/robotiq_drive_v2.usda.tmpl",
+      "contact_last": false,
+      "disable_sleeping": true,
+      "mimic_velocity_from_asset": true,
+      "physics_substeps": 1,
+      "revision": "franka-robotiq-drive-v2",
+      "solver_type": 1
+    },
+    "dual_tianji_marvin": {
+      "asset_overlay": "tianji_tcp_marker_v1",
+      "contact_last": false,
+      "disable_sleeping": false,
+      "mimic_velocity_from_asset": false,
+      "physics_substeps": 1,
+      "revision": "tianji-tcp-marker-v1",
+      "solver_type": 1
+    }
+  },
+  "overrides": {
+    "ds42-17-concise-s0-l19-franka-2f85": {
+      "dual_franka_robotiq": {
+        "asset_overlay": "assets_overlays/robotiq_drive_v2.usda.tmpl",
+        "contact_last": false,
+        "disable_sleeping": true,
+        "mimic_velocity_from_asset": true,
+        "physics_substeps": 4,
+        "revision": "franka-drive-v2-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    },
+    "ds42-17-concise-s0-l27-franka-2f85": {
+      "dual_franka_robotiq": {
+        "asset_overlay": "assets_overlays/robotiq_drive_v2.usda.tmpl",
+        "contact_last": false,
+        "disable_sleeping": true,
+        "mimic_velocity_from_asset": true,
+        "physics_substeps": 4,
+        "revision": "franka-drive-v2-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    },
+    "ds70-62-concise-s0-l11-franka-2f85": {
+      "dual_franka_robotiq": {
+        "asset_overlay": "assets_overlays/robotiq_drive_v2.usda.tmpl",
+        "contact_last": false,
+        "disable_sleeping": true,
+        "mimic_velocity_from_asset": true,
+        "physics_substeps": 4,
+        "revision": "franka-drive-v2-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    },
+    "ds70-62-concise-s0-l11-tianji-marvin": {
+      "dual_tianji_marvin": {
+        "asset_overlay": "tianji_tcp_marker_v1",
+        "contact_last": false,
+        "disable_sleeping": false,
+        "mimic_velocity_from_asset": false,
+        "physics_substeps": 4,
+        "revision": "tianji-tcp-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    },
+    "ds70-62-concise-s0-l19-franka-2f85": {
+      "dual_franka_robotiq": {
+        "asset_overlay": "assets_overlays/robotiq_drive_v2.usda.tmpl",
+        "contact_last": false,
+        "disable_sleeping": true,
+        "mimic_velocity_from_asset": true,
+        "physics_substeps": 4,
+        "revision": "franka-drive-v2-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    },
+    "ds70-62-concise-s0-l19-tianji-marvin": {
+      "dual_tianji_marvin": {
+        "asset_overlay": "tianji_tcp_marker_v1",
+        "contact_last": false,
+        "disable_sleeping": false,
+        "mimic_velocity_from_asset": false,
+        "physics_substeps": 4,
+        "revision": "tianji-tcp-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    },
+    "ds70-62-concise-s0-l27-franka-2f85": {
+      "dual_franka_robotiq": {
+        "asset_overlay": "assets_overlays/robotiq_drive_v2.usda.tmpl",
+        "contact_last": false,
+        "disable_sleeping": true,
+        "mimic_velocity_from_asset": true,
+        "physics_substeps": 4,
+        "revision": "franka-drive-v2-clutter-gpu-v1-dt1ms",
+        "rigid_assets_preset": "clutter_partitioned",
+        "solver_type": 1
+      }
+    }
+  }
+}

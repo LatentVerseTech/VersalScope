@@ -1,0 +1,66 @@
+#usda 1.0
+(
+    customLayerData = {
+        bool calibrated_hardware_dynamics = 0
+        double drive_damping_nm_s_per_rad = 0.06
+        double drive_stiffness_nm_per_rad = 200
+        double mimic_damping_ratio = 2
+        double mimic_natural_frequency = 1000
+        string revision = "franka-robotiq-drive-v2"
+        string source = "${FRANKA_ROBOTIQ_USD}"
+    }
+    defaultPrim = "panda"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "panda" (
+    prepend references = @${FRANKA_ROBOTIQ_USD}@</panda>
+)
+{
+    over "Gripper"
+    {
+        over "Robotiq_2F_85"
+        {
+            over "Joints"
+            {
+                over "finger_joint"
+                {
+                    float drive:angular:physics:damping = 0.0010471975
+                    float drive:angular:physics:stiffness = 3.4906585
+                }
+
+                over "right_outer_knuckle_joint"
+                {
+                    float physxMimicJoint:rotZ:dampingRatio = 2
+                    float physxMimicJoint:rotZ:naturalFrequency = 1000
+                }
+
+                over "right_inner_finger_joint"
+                {
+                    float physxMimicJoint:rotX:dampingRatio = 2
+                    float physxMimicJoint:rotX:naturalFrequency = 1000
+                }
+
+                over "right_inner_finger_knuckle_joint"
+                {
+                    float physxMimicJoint:rotX:dampingRatio = 2
+                    float physxMimicJoint:rotX:naturalFrequency = 1000
+                }
+
+                over "left_inner_finger_knuckle_joint"
+                {
+                    float physxMimicJoint:rotX:dampingRatio = 2
+                    float physxMimicJoint:rotX:naturalFrequency = 1000
+                }
+
+                over "left_inner_finger_joint"
+                {
+                    float physxMimicJoint:rotX:dampingRatio = 2
+                    float physxMimicJoint:rotX:naturalFrequency = 1000
+                }
+            }
+        }
+    }
+}
+

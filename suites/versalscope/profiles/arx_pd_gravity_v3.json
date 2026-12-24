@@ -1,0 +1,54 @@
+{
+  "source": "https://github.com/real-stanford/arx5-sdk/blob/main/include/app/config.h",
+  "basis": "X5 robot limits and joint_controller_6 default gains",
+  "scope": "Simulation prior, not hardware identification. SDK motor gain units and motor-current conversion are not independently calibrated here. Native linear gripper, gravity treatment, armature and geometry are retained.",
+  "robots": {
+    "x5": {
+      "joint1": {
+        "kp": 80.0,
+        "kd": 2.0,
+        "effort_limit": 30.0,
+        "velocity_limit": 5.0
+      },
+      "joint2": {
+        "kp": 70.0,
+        "kd": 2.0,
+        "effort_limit": 40.0,
+        "velocity_limit": 5.0
+      },
+      "joint3": {
+        "kp": 70.0,
+        "kd": 2.0,
+        "effort_limit": 30.0,
+        "velocity_limit": 5.5
+      },
+      "joint4": {
+        "kp": 30.0,
+        "kd": 1.0,
+        "effort_limit": 15.0,
+        "velocity_limit": 5.5
+      },
+      "joint5": {
+        "kp": 30.0,
+        "kd": 1.0,
+        "effort_limit": 10.0,
+        "velocity_limit": 5.0
+      },
+      "joint6": {
+        "kp": 20.0,
+        "kd": 0.7,
+        "effort_limit": 10.0,
+        "velocity_limit": 5.0
+      }
+    }
+  },
+  "revision": "factory-arx-physical-v3",
+  "damping_ratio": 1.0,
+  "source_config": "profiles/arx_pd_gravity_v3.json",
+  "randomization": false,
+  "application": "after_native_preparation_before_policy; fixed_during_episode",
+  "target_handoff": "preserve_motor_reference_as_current_factory",
+  "robot_gravity_mode": "enabled_with_robot_only_imperfect_compensation",
+  "gravity_compensation_fraction": 0.9,
+  "source_gain_interpretation": "simulation_prior_not_calibrated_motor_current_units"
+}

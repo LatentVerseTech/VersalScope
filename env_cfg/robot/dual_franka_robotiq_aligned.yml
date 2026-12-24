@@ -1,0 +1,62 @@
+# ARX initial EEF alignment plus derived ARX wrist optical mounts.
+robots:
+- robot_type: arm
+  robot_name: franka_robotiq
+  coupled: false
+  default_root_pos:
+  - -0.6
+  - -0.45
+  - 0.765
+  default_root_rot:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 0.0
+  grasp_perfect_direction: top_down_little_right
+  initial_arm_joint_positions:
+  - 1.561903715133667
+  - -1.0751843452453613
+  - -1.9347176551818848
+  - -2.833113431930542
+  - 0.7910700440406799
+  - 2.4722118377685547
+  - -2.653988838195801
+  wrist_camera_pose:
+  - 0.08484281466467647
+  - 5.4957212765494035e-05
+  - 0.05093985470917217
+  - 0.6124687271691659
+  - 0.353595754697846
+  - -0.3534909515126045
+  - -0.6122877164357914
+  wrist_camera_type: d435
+- robot_type: arm
+  robot_name: franka_robotiq
+  coupled: false
+  default_root_pos:
+  - 0.6
+  - -0.45
+  - 0.765
+  default_root_rot:
+  - 6.123233995736766e-17
+  - 0.0
+  - 0.0
+  - 1.0
+  grasp_perfect_direction: top_down_little_left
+  initial_arm_joint_positions:
+  - -1.5604565143585205
+  - -1.073129415512085
+  - 1.9346576929092407
+  - -2.835569381713867
+  - -0.7928045392036438
+  - 2.47145676612854
+  - 2.656400680541992
+  wrist_camera_pose:
+  - 0.08484245381035782
+  - 5.503409988572017e-05
+  - 0.050939929764588165
+  - 0.6124684476105444
+  - 0.35359516616982145
+  - -0.353491221589426
+  - -0.6122881800280662
+  wrist_camera_type: d435

@@ -1,0 +1,228 @@
+{
+  "home": "elbows_down_ready",
+  "world_anchor_xyz_wxyz": [
+    0.0,
+    -0.45,
+    1.25,
+    0.7071067811865477,
+    0.0,
+    0.0,
+    0.7071067811865475
+  ],
+  "arms": {
+    "left": {
+      "urdf": "left.urdf",
+      "base_link": "Base_L",
+      "ee_link": "Link7_L",
+      "arm_joints": [
+        "Joint1_L",
+        "Joint2_L",
+        "Joint3_L",
+        "Joint4_L",
+        "Joint5_L",
+        "Joint6_L",
+        "Joint7_L"
+      ],
+      "home": [
+        2.043442069015952,
+        -1.192116097175857,
+        -1.6182349932761326,
+        -2.326265029393859,
+        -1.2197952438344781,
+        0.41953948788975465,
+        0.709552947028503
+      ],
+      "ready_tool_pose": [
+        -0.2599391015291296,
+        -0.1997083047293452,
+        1.0200554598608103,
+        0.16152348915747922,
+        -0.2799695085869745,
+        0.8196084231256937,
+        0.47304256621722257
+      ],
+      "ready_elbow_position": [
+        -0.3129924151362112,
+        -0.5455171182991179,
+        1.023691697840395
+      ],
+      "visuals": {
+        "Base_L": "visuals/left/Base_L.usda",
+        "Link1_L": "visuals/left/Link1_L.usda",
+        "Link2_L": "visuals/left/Link2_L.usda",
+        "Link3_L": "visuals/left/Link3_L.usda",
+        "Link4_L": "visuals/left/Link4_L.usda",
+        "Link5_L": "visuals/left/Link5_L.usda",
+        "Link6_L": "visuals/left/Link6_L.usda",
+        "Link7_L": "visuals/left/Link7_L.usda",
+        "flange_straight": "visuals/left/marvin_flange.usda",
+        "SHW5G": "visuals/left/marvin_camera.usda",
+        "gripper_base": "visuals/left/marvin_gripper_base.usda",
+        "finger": "visuals/left/marvin_right_finger.usda"
+      },
+      "base_pose": [
+        -0.05600000000000002,
+        -0.45,
+        1.25,
+        0.5000000000000001,
+        -0.5,
+        -0.4999999999999999,
+        0.5
+      ],
+      "camera_pose": [
+        1.228406902046856e-08,
+        -0.1480625904025233,
+        0.05771835323716345,
+        -2.714968198609428e-07,
+        -2.5831196917472193e-06,
+        0.629320391050336,
+        0.7771459614522268
+      ],
+      "native_from_canonical": [
+        [
+          0.9999999999865075,
+          -3.673205103554844e-06,
+          3.6732051032495328e-06,
+          6.75869738997914e-08
+        ],
+        [
+          3.6732051033327995e-06,
+          -5.55119668466338e-17,
+          -0.9999999999932536,
+          -0.10539999999987586
+        ],
+        [
+          3.6732051034715774e-06,
+          0.9999999999932536,
+          1.349240164039145e-11,
+          2.4826019018320266e-13
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_body_names": [
+        "marvin_left_finger",
+        "marvin_right_finger"
+      ]
+    },
+    "right": {
+      "urdf": "right.urdf",
+      "base_link": "Base_R",
+      "ee_link": "Link7_R",
+      "arm_joints": [
+        "Joint1_R",
+        "Joint2_R",
+        "Joint3_R",
+        "Joint4_R",
+        "Joint5_R",
+        "Joint6_R",
+        "Joint7_R"
+      ],
+      "home": [
+        -2.043437979608025,
+        -1.1921123849493667,
+        1.6182042874907974,
+        -2.326258389219631,
+        1.2284194461755742,
+        0.4127341457165427,
+        -0.7130604786135362
+      ],
+      "ready_tool_pose": [
+        0.25993909703142704,
+        -0.1997083053073252,
+        1.0200554607404315,
+        -0.16399037772253566,
+        0.28424373795720365,
+        0.818135925485646,
+        0.47219303348978214
+      ],
+      "ready_elbow_position": [
+        0.3129928948461826,
+        -0.5455166838561267,
+        1.0236918771276677
+      ],
+      "visuals": {
+        "Base_R": "visuals/right/Base_R.usda",
+        "Link1_R": "visuals/right/Link1_R.usda",
+        "Link2_R": "visuals/right/Link2_R.usda",
+        "Link3_R": "visuals/right/Link3_R.usda",
+        "Link4_R": "visuals/right/Link4_R.usda",
+        "Link5_R": "visuals/right/Link5_R.usda",
+        "Link6_R": "visuals/right/Link6_R.usda",
+        "Link7_R": "visuals/right/Link7_R.usda",
+        "flange_straight": "visuals/right/marvin_flange.usda",
+        "SHW5G": "visuals/right/marvin_camera.usda",
+        "gripper_base": "visuals/right/marvin_gripper_base.usda",
+        "finger": "visuals/right/marvin_right_finger.usda"
+      },
+      "base_pose": [
+        0.05600000000000002,
+        -0.45,
+        1.25,
+        0.5000000000000001,
+        0.5,
+        0.4999999999999999,
+        0.5
+      ],
+      "camera_pose": [
+        1.228406902046856e-08,
+        -0.1480625904025233,
+        0.05771835323716345,
+        -2.714968198609428e-07,
+        -2.5831196917472193e-06,
+        0.629320391050336,
+        0.7771459614522268
+      ],
+      "native_from_canonical": [
+        [
+          0.9999999999865075,
+          -3.673205103554844e-06,
+          3.6732051032495328e-06,
+          6.75869738997914e-08
+        ],
+        [
+          3.6732051033327995e-06,
+          -5.55119668466338e-17,
+          -0.9999999999932536,
+          -0.10539999999987586
+        ],
+        [
+          3.6732051034715774e-06,
+          0.9999999999932536,
+          1.349240164039145e-11,
+          2.4826019018320266e-13
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_body_names": [
+        "marvin_left_finger",
+        "marvin_right_finger"
+      ]
+    }
+  },
+  "appearance": "Public GLB white/silver/black material groups transferred onto original CAD visual triangles; original collision geometry and inertias retained.",
+  "head_camera": {
+    "position": [
+      0.0,
+      -0.25,
+      1.55
+    ],
+    "orientation_xyz_deg": [
+      18.0,
+      0.0,
+      0.0
+    ]
+  },
+  "camera": "Public housing mount, synthetic optical centre 4 mm along its +Z; not measured hand-eye calibration.",
+  "dynamics": "Source inertias/limits; missing inertias use Isaac density 1000 kg/m3. Simulation PD and table anchor are benchmark choices, not factory calibration.",
+  "planner": "Arm spheres and table only; no payload/inter-arm collision guarantee."
+}

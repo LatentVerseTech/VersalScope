@@ -1,0 +1,24 @@
+robots:
+  - {
+    robot_type: arm,
+    robot_name: ur10e_wuji_left,
+    side: left,
+    coupled: False,
+    # Humanoid/torso layout: both UR bases bolt horizontally to opposite sides
+    # of one central column behind the table's front edge.  Local +Z (the UR
+    # mounting normal) points outward from the column, so the arm leaves the
+    # torso like a left shoulder rather than rising from a floor pedestal.
+    default_root_pos: [-0.16, -0.76, 1.05],
+    default_root_rot: [0.7071068, 0.0, -0.7071068, 0.0],
+    grasp_perfect_direction: "top_down_little_right"
+  }
+  - {
+    robot_type: arm,
+    robot_name: ur10e_wuji_right,
+    side: right,
+    coupled: False,
+    default_root_pos: [0.16, -0.76, 1.05],
+    # Mirror the lateral mounting normal for the right shoulder.
+    default_root_rot: [0.7071068, 0.0, 0.7071068, 0.0],
+    grasp_perfect_direction: "top_down_little_left"
+  }

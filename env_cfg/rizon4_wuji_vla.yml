@@ -1,0 +1,22 @@
+config_name: rizon4_wuji_vla
+layout_config_name: arx_x5
+lock_robot_config: true
+
+config:
+  sim: sim_config
+  scene: wuji_fold
+  robot: dual_rizon4_wuji
+  camera: wuji_fold_vla_camera
+
+observation:
+  collect_freq: 10
+  render_passes: 2
+  robot:
+    joint_states: true
+    world_ee_state: true
+  vision:
+    approximate_depth: false
+    depth: false
+    intrinsic_matrix: false
+    extrinsic_matrix: false
+    shape: true

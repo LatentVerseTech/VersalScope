@@ -1,0 +1,23 @@
+config_name: franka_wuji
+# Reuse RoboDojo's released random-clothes layouts and particle-cloth task;
+# only the robot embodiment and WUJI ego cameras are replaced.
+layout_config_name: arx_x5
+lock_robot_config: true
+
+config:
+  sim: sim_config
+  scene: wuji_fold
+  robot: dual_franka_wuji
+  camera: wuji_fold_camera
+
+observation:
+  collect_freq: 25
+  robot:
+    joint_states: true
+    world_ee_state: true
+  vision:
+    approximate_depth: false
+    depth: false
+    intrinsic_matrix: false
+    extrinsic_matrix: false
+    shape: true

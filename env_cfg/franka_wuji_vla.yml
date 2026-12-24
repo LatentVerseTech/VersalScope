@@ -1,0 +1,26 @@
+config_name: franka_wuji_vla
+layout_config_name: arx_x5
+lock_robot_config: true
+
+config:
+  sim: sim_config
+  scene: wuji_fold
+  robot: dual_franka_wuji
+  camera: wuji_fold_vla_camera
+
+observation:
+  # The composed Franka+WUJI arm needs more than 10 Isaac physics ticks to
+  # settle an EEF waypoint.  At 25 Hz a new IK target arrived after only 0.04 s
+  # and the residual wrist motion made the rigid wrist cameras appear to drift.
+  # Ten Hz gives each bounded action 25 physics ticks (0.10 s) while keeping
+  # the RGB/state-only policy boundary unchanged.
+  collect_freq: 10
+  robot:
+    joint_states: true
+    world_ee_state: true
+  vision:
+    approximate_depth: false
+    depth: false
+    intrinsic_matrix: false
+    extrinsic_matrix: false
+    shape: true

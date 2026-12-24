@@ -1,0 +1,56 @@
+{
+  "version": "development-20261001",
+  "name": null,
+  "release_status": "under_construction",
+  "purpose": "当前只评固定局部子任务及局部动作组合，使用训练风格简洁/详细两条指令track；先完成整套建设再恢复三模型评测。历史整局/Luna接口保留但不启用。",
+  "current_scope": {"registry": "local_subtasks_v2.json", "active_layers": ["execution", "language"], "instruction_tracks": ["concise", "detailed"], "model_evaluation": "paused_until_whole_benchmark_completed", "historical_only": ["system", "memory", "long_horizon", "planner_assisted"], "qualification_runs": "原生正反例与初态测试可运行；不是待评模型能力成绩"},
+  "benchmark_tracks": {
+    "subtask": {"layers": ["execution", "language"], "input": "固定公开当前subtask，不动态切段", "start": "原生初态或原生动作准备后通过前提校验的独立起点", "end": "本子任务目标/约束/预算判定", "scale": "扩展全部适用且通过起点验收的预注册layout；不依据被测模型成功率选样"},
+    "system": {"layers": ["luna"], "input": "规划器读取官方目标、RGB、机器人state与声明的公开历史，生成当前subtask", "start": "官方原生初态", "end": "官方完整目标、约束、回位要求和步数上限", "scale": "固定代表性任务/layout，三模型配对，规划调用成本单列"}
+  },
+  "prepared_case_contract": {
+    "fields": ["source_task_seed_layout", "native_action_prefix", "public_subtask", "start_preconditions", "goal_predicates", "forbidden_events", "control_budget", "positive_negative_witnesses"],
+    "build_order": ["选择训练粒度可表达且可独立验收的动作段", "采集或导入完整原生命令前缀，缺步不插值", "独立重放验证起点和物理稳定性", "审查RGB可辨识性和固定指令", "验证成功及反例不会被误判", "冻结同模型无关起点和布局集合后才正式评测"],
+    "grasp": "物体在桌面且可达；抬高只证明高度结果，稳定抓持另需接触/相对运动与持物证据，不能把飞出当抓住",
+    "place_or_insert": "已稳定持物、目标容器/孔位可见可达；只计模型交接之后的放置/插入，不把准备阶段算模型成绩",
+    "recovery": "真实抓空/滑落/放偏等可恢复状态；冻结生成过程并证明可恢复，不瞬移物体或按被测模型结果挑选"
+  },
+  "axes": {
+    "execution": ["stable_grasp", "transport", "place_release", "push", "stack", "insert", "rotate_articulate", "handover", "bimanual", "tool_use", "deformable", "pour"],
+    "instruction": ["object_identity", "attribute", "spatial_relation", "quantity", "order", "arm_choice", "prohibition", "paraphrase", "conditional"],
+    "generalization": ["layout", "object_instance", "appearance", "composition"],
+    "recovery": ["missed_grasp", "slip", "misplacement", "occlusion"],
+    "memory": ["object_location", "demonstrated_sequence", "delayed_instruction"],
+    "long_horizon": ["dependency_chain", "repeated_operations", "completion_and_return"]
+  },
+  "qualification": {
+    "layouts_per_case_min": 3,
+    "repeat_initialization_min": 2,
+    "requires_success_witness": true,
+    "requires_false_positive_counterexample": true,
+    "requires_public_instruction_review": true,
+    "requires_fixed_denominator": true,
+    "model_success_not_required_for_case_admission": true,
+    "strict_ood_requires_complete_per_model_exposure": true
+  },
+  "conditions": {
+    "atomic": "给定经过物理验证的子任务起点及固定当前段指令，模型闭环控制",
+    "compositional": "仍是一个局部子任务，如先对齐再小幅下移。整段固定一条指令，无Luna/GT切段；记录必要的事件顺序、终态和约束，不要求完成官方整局，不把单动作对照成功设为组合判分前提。",
+    "planner_assisted": "Luna/人工文本是独立辅助赛道；不能与纯动作模型混排名",
+    "prepared_start": "原生reset加固定原生action前缀；前缀物理有效性与起点前提每次重验；不向policy发送前缀中的私有评分信息",
+    "recovery": "从物理可恢复的失败起点继续；失败状态和可达见证需在看测试模型结果前冻结"
+  },
+  "information_boundary": {
+    "policy": ["current_rgb", "robot_state", "public_instruction", "declared_camera_calibration", "declared_public_history"],
+    "judge_only": ["object_poses", "contact_or_motion_evidence", "reward_predicates", "task_success", "initialization_validation"],
+    "never": ["GT_subtask_schedule_to_policy", "hidden_action_correction", "teacher_actions_scored_as_policy", "model_success_based_case_selection"]
+  },
+  "scoring": {
+    "primary": "各能力独立成功率和固定分母覆盖率；不合成未经论证的总加权分",
+    "secondary": ["stage_completion", "constraint_violations", "control_steps", "wall_time", "planner_cost", "paired_instruction_success", "standard_random_gap"],
+    "errors": "pending/init_invalid/runtime_error与正常任务失败分开；不丢弃原计划分母",
+    "matching": "相同case、seed、layout、initialization和预算；只在共同有效结果上比较，同时显示未完成项",
+    "confidence": "3layout只作筛查；正式差异结论需增加预先固定layout/seed及按任务聚类的不确定性分析"
+  },
+  "release_checklist": ["all_required_axes_have_qualified_cases", "all_selected_cases_qualified", "init_replay_repeatable", "judge_positive_negative_tests", "train_infer_contract_checked", "history_interface_declared", "exposure_audited", "videos_h264_verified", "fixed_plan_frozen", "no_policy_truth_leak"]
+}
