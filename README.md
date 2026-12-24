@@ -20,22 +20,27 @@ Every trial is scored by independent simulator-side physical judges (zero privil
 
 ## Zero-Shot Results (1,800 Trials per Model)
 
+### Instruction Following (IF, 0–100)
+
 | Model | Action / Regime | ARX IID | ARX OOD | ARX All | Franka IID | Franka OOD | Franka All | Tianji IID | Tianji OOD | Tianji All |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| *Panel A: Instruction Following (IF, 0–100)* | | | | | | | | | | |
-| WorldScape 2.5-Preview | Joint (RD post-train) | **34.6** | 11.0 | 22.8 | — | — | — | — | — | — |
-| Motubrain 2.0 | Joint (RD post-train) | 32.0 | 8.9 | 20.4 | — | — | — | — | — | — |
-| VPP2 | EEF (RD post-train) | 32.2 | 9.0 | 20.6 | 12.8 | 6.9 | 9.9 | 9.7 | 5.3 | 7.5 |
-| WALL-OSS-1.0-lite | EEF (RD post-train) | 30.5 | 11.4 | 20.9 | 12.2 | 7.8 | 10.0 | 12.8 | 11.4 | 12.1 |
-| Era0 | EEF (RD post-train) | 19.2 | 6.4 | 12.8 | 6.4 | 6.4 | 6.4 | 7.2 | 2.8 | 5.0 |
+| WorldScape 2.5-Preview | Joint (RoboDojo-tuned) | **34.6** | 11.0 | 22.8 | — | — | — | — | — | — |
+| Motubrain 2.0 | Joint (RoboDojo-tuned) | 32.0 | 8.9 | 20.4 | — | — | — | — | — | — |
+| VPP2 | EEF (RoboDojo-tuned) | 32.2 | 9.0 | 20.6 | 12.8 | 6.9 | 9.9 | 9.7 | 5.3 | 7.5 |
+| WALL-OSS-1.0-lite | EEF (RoboDojo-tuned) | 30.5 | 11.4 | 20.9 | 12.2 | 7.8 | 10.0 | 12.8 | 11.4 | 12.1 |
+| Era0 | EEF (RoboDojo-tuned) | 19.2 | 6.4 | 12.8 | 6.4 | 6.4 | 6.4 | 7.2 | 2.8 | 5.0 |
 | Dream-1-Beta | EEF (API) | 5.0 | 3.2 | 4.1 | 3.7 | 2.8 | 3.3 | 4.6 | 5.1 | 4.8 |
 | **Versal (Ours)** | EEF (Pretrained) | 31.7 | **14.4** | **23.0** | **22.8** | **10.9** | **16.9** | **21.1** | **13.1** | **17.1** |
-| *Panel B: Task Success Rate (SR, %)* | | | | | | | | | | |
-| WorldScape 2.5-Preview | Joint (RD post-train) | **24.8** | 6.5 | 15.6 | — | — | — | — | — | — |
-| Motubrain 2.0 | Joint (RD post-train) | 24.6 | 4.6 | 14.6 | — | — | — | — | — | — |
-| VPP2 | EEF (RD post-train) | 24.1 | 5.9 | 15.0 | 4.4 | 0.6 | 2.5 | 4.4 | 1.7 | 3.1 |
-| WALL-OSS-1.0-lite | EEF (RD post-train) | 20.6 | 6.3 | 13.4 | 5.6 | 2.8 | 4.2 | 6.7 | 3.9 | 5.3 |
-| Era0 | EEF (RD post-train) | 13.7 | 2.2 | 8.0 | 2.8 | 1.7 | 2.2 | 3.9 | 2.8 | 3.3 |
+
+### Task Success Rate (SR, %)
+
+| Model | Action / Regime | ARX IID | ARX OOD | ARX All | Franka IID | Franka OOD | Franka All | Tianji IID | Tianji OOD | Tianji All |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| WorldScape 2.5-Preview | Joint (RoboDojo-tuned) | **24.8** | 6.5 | 15.6 | — | — | — | — | — | — |
+| Motubrain 2.0 | Joint (RoboDojo-tuned) | 24.6 | 4.6 | 14.6 | — | — | — | — | — | — |
+| VPP2 | EEF (RoboDojo-tuned) | 24.1 | 5.9 | 15.0 | 4.4 | 0.6 | 2.5 | 4.4 | 1.7 | 3.1 |
+| WALL-OSS-1.0-lite | EEF (RoboDojo-tuned) | 20.6 | 6.3 | 13.4 | 5.6 | 2.8 | 4.2 | 6.7 | 3.9 | 5.3 |
+| Era0 | EEF (RoboDojo-tuned) | 13.7 | 2.2 | 8.0 | 2.8 | 1.7 | 2.2 | 3.9 | 2.8 | 3.3 |
 | Dream-1-Beta | EEF (API) | 4.1 | 1.9 | 3.0 | 1.1 | 0.6 | 0.8 | 2.3 | 1.7 | 2.0 |
 | **Versal (Ours)** | EEF (Pretrained) | 23.0 | **9.3** | **16.1** | **14.4** | **3.3** | **8.9** | **9.4** | **5.6** | **7.5** |
 
@@ -114,7 +119,7 @@ python -m versalscope eval \
   --sim-python /path/to/isaac-sim-env/bin/python \
   --output ./runs/my_model
 
-# Print Panel A (IF 0–100) & Panel B (SR %) summary table
+# Print Instruction Following (IF) and Task Success Rate (SR) summary table
 python -m versalscope score --input ./runs/my_model --rescore-instruction
 ```
 
